@@ -1,0 +1,77 @@
+body{
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#0b3d2e;
+font-family:Arial;
+}
+
+/* Banner Size */
+
+.banner{
+width:700px;
+height:900px;
+background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url("mosque-bg.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:30px;
+border-radius:15px;
+}
+
+/* Lanterns */
+
+.lanterns{
+font-size:40px;
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+}
+
+/* Title */
+
+h1{
+color:gold;
+font-size:40px;
+}
+
+/* Info */
+
+.info{
+font-size:18px;
+margin-bottom:20px;
+}
+
+/* Imam */
+
+.imam img{
+width:150px;
+height:150px;
+border-radius:50%;
+border:5px solid gold;
+object-fit:cover;
+}
+
+/* Guests */
+
+.guests{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:30px;
+}
+
+.guest img{
+width:100px;
+height:100px;
+border-radius:10px;
+border:3px solid gold;
+object-fit:cover;
+}
+
+.guest p{
+font-size:12px;
+}
